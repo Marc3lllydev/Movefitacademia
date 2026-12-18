@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -310,10 +309,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
     <div class="hero-grid">
 
       <div class="hero-content">
-        <p class="loc-badge">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
-          Academia em Castanhal-PA
-        </p>
+        <p class="loc-badge">INAUGURAÇÃO EM BREVE</p>
 
         <h1>
           <span class="h1-a">Sua<br><span class="w">evolução</span></span>
@@ -324,7 +320,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
         <p class="lead">Estrutura completa, treinos personalizados e o ambiente ideal para você alcançar seus objetivos.</p>
 
         <div class="hero-ctas">
-          <a href="#planos" class="btn btn-grad btn-lg">Ver planos e matricular
+          <a href="#planos" class="btn btn-grad btn-lg">Ver promoção de inauguração
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
           <a href="#visita" class="btn btn-outline btn-lg">
@@ -339,7 +335,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
           <div class="hcard-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9.5v5M21 9.5v5M6 12h12"/></svg>
           </div>
-          <h3><span>Estrutura</span><span><em>para sua evolução</em></span></h3>
+          <h3><span>Estrutura</span><span><em>completa para sua evolução</em></span></h3>
         </div>
 
         <div class="hcard">
@@ -370,7 +366,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
   <div class="container">
     <div class="sec-head">
       <h2>Por que a <span class="azul">MOVE.FIT</span>?</h2>
-      <p>Mais do que uma sala de musculação: um lugar para cuidar do corpo e da rotina.</p>
+      <p>Uma estrutura completa, preparada para oferecer qualidade, conforto e evolução em cada treino.</p>
     </div>
 
     <div class="grid2">
@@ -395,7 +391,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
       <div class="why-card">
         <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
         <h3>Atendimento direto</h3>
-        <p>Tire dúvidas, receba orientação e faça sua matrícula pelo WhatsApp, sem burocracia.</p>
+        <p>Tire dúvidas, receba orientação e faça sua matrícula pelo WhatsApp.</p>
       </div>
     </div>
   </div>
@@ -405,7 +401,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
   <div class="container">
     <div class="sec-head">
       <h2>Escolha seu <span class="azul">plano</span></h2>
-      <p>Comece hoje e evolua no seu ritmo.</p>
+      <p>Aproveite os preços de inauguração.</p>
     </div>
 
     <div class="planos">
@@ -452,8 +448,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
 
     <div class="visita" id="visitaGrid">
       <div class="panel" id="painelHoras">
-        <h3>Horário de funcionamento</h3>
-        <div id="aberto" class="aberto" hidden></div>
+        <h3>Horário de funcionamento após a inauguração</h3>
         <ul class="horas" id="horas"></ul>
       </div>
 
@@ -604,7 +599,7 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
     whatsMsg:'Olá! Gostaria de saber mais sobre a MOVE.FIT',
     trabalheMsg:'Olá! Tenho interesse em trabalhar na MOVE.FIT. Posso enviar meu currículo?',
     email:'',
-    instagram:'',
+    instagram:'move.fit.academia',
     endereco:'Rua Doutor Laureano Francisco Alves de Melo, 474 - Jaderlândia, Castanhal - PA',
     coords:'',
     maps:'',
@@ -701,37 +696,12 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
     a.rel='noopener';
   });
 
-  /* HORÁRIOS */
-  function agora(){
-    var o={};
-    new Intl.DateTimeFormat('en-US',{
-      timeZone:'America/Belem',
-      weekday:'short',
-      hour:'2-digit',
-      minute:'2-digit',
-      hour12:false
-    }).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
-
-    return {
-      dow:{Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday],
-      min:(+o.hour%24)*60+ +o.minute
-    };
-  }
-
-  function mins(h){
-    var p=h.split(':');
-    return +p[0]*60+ +p[1];
-  }
-
-  function fmt(h){
-    return h.replace(':','h').replace(/h00$/,'h');
-  }
-
+  /* HORÁRIOS APÓS A INAUGURAÇÃO */
   if(!CONFIG.horarios.length){
     $('painelHoras').remove();
     $('visitaGrid').classList.add('solo');
   }else{
-    var ul=$('horas'),box=$('aberto'),t=agora(),aberto=false;
+    var ul=$('horas');
 
     CONFIG.horarios.forEach(function(h){
       var li=document.createElement('li');
@@ -739,21 +709,14 @@ url("foto-hero.jpg") 50% 40%/cover no-repeat,#030407;
       var s=document.createElement('span');
 
       b.textContent=h.rotulo;
-      s.textContent=h.abre&&h.fecha?fmt(h.abre)+' às '+fmt(h.fecha):'Fechado';
-
-      if(h.dias.indexOf(t.dow)>-1){
-        li.className='hoje';
-        if(h.abre&&h.fecha&&t.min>=mins(h.abre)&&t.min<mins(h.fecha))aberto=true;
-      }
+      s.textContent=h.abre&&h.fecha
+        ? h.abre.replace(':','h').replace(/h00$/,'h')+' às '+h.fecha.replace(':','h').replace(/h00$/,'h')
+        : 'Fechado';
 
       li.appendChild(b);
       li.appendChild(s);
       ul.appendChild(li);
     });
-
-    box.hidden=false;
-    box.className='aberto '+(aberto?'on':'off');
-    box.textContent=aberto?'Aberto agora':'Fechado agora';
   }
 
   /* FORMULÁRIO WHATSAPP */
