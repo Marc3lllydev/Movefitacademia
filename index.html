@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOVE.FIT | Academia em Castanhal-PA</title>
+<meta name="description" content="MOVE.FIT, academia em Castanhal-PA com ambiente climatizado, professores qualificados e planos a partir de R$ 70 por mês. Agende sua visita pelo WhatsApp.">
+<meta name="theme-color" content="#050505">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="MOVE.FIT | Academia em Castanhal-PA">
+<meta property="og:description" content="Ambiente climatizado, professores qualificados e planos a partir de R$ 70/mês. Conheça a MOVE.FIT.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='900' font-style='italic' text-anchor='middle' fill='%230052ff' font-family='Arial'%3EM%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --az:#0052ff;--azd:#002e8f;--azt:#5a94ff;
+  --ouro:linear-gradient(135deg,#f3e5ab,#d4af37 50%,#aa7c11);
+  --bg:#050505;--card:#0d0d0d;--cz:#a0a0a0;--cl:#e8e8e8;--bd:#1f1f1f;--zap:#25d366;
+  --grad-btn:linear-gradient(135deg,#00226b 0%,#0052ff 48%,#4d88ff 84%,#eef5ff 100%);
+  --grad-btn-h:linear-gradient(135deg,#002b85 0%,#125eff 50%,#6397ff 85%,#f5f9ff 100%);
+  --pad:clamp(16px,4vw,32px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--cl);font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:68px}
+body.no-scroll{overflow:hidden}
+a{text-decoration:none;color:inherit}ul{list-style:none}
+:focus-visible{outline:2px solid var(--azt);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;z-index:10000;background:#fff;color:#000;padding:8px 14px;border-radius:6px;font-weight:700}
+.skip:focus{left:8px}
+.container{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+.azul{color:var(--azt)}
+h1,h2,h3{font-weight:800;line-height:1.15}
+section{padding:clamp(48px,7vw,84px) 0}
+.alt{background:#080808}
+.eyebrow{color:var(--azt);font-weight:700;font-size:13px;letter-spacing:.5px;margin-bottom:10px}
+
+/* BOTÕES */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;border:2px solid var(--az);font-family:inherit;transition:transform .15s,background .2s,box-shadow .2s,border-color .2s;text-align:center}
+.btn-grad{background:var(--grad-btn);color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:800;letter-spacing:.3px;box-shadow:0 4px 18px rgba(0,82,255,.38),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-grad:hover{background:var(--grad-btn-h);transform:translateY(-2px);box-shadow:0 6px 22px rgba(46,114,255,.52),inset 0 1px 0 rgba(255,255,255,.5)}
+.btn-lg{padding:14px 32px;font-size:15px}
+.btn-outline{background:transparent;color:#fff;border-color:#333}.btn-outline:hover{border-color:var(--az)}
+.sec-head{text-align:center;max-width:640px;margin:0 auto clamp(28px,5vw,44px)}
+.sec-head h2{font-size:clamp(26px,4vw,40px);color:#fff}
+.sec-head p{color:var(--cz);margin-top:12px}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;width:100%;z-index:9990;padding-top:env(safe-area-inset-top,0px)}
+header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(10,14,24,.62);border-bottom:1px solid rgba(255,255,255,.14);box-shadow:0 4px 20px rgba(0,0,0,.28);backdrop-filter:blur(18px) saturate(165%);-webkit-backdrop-filter:blur(18px) saturate(165%);transition:background .25s}
+header.scrolled::before{background:rgba(8,12,22,.85)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--pad);max-width:1180px;margin:0 auto}
+.logo{font-size:22px;font-weight:900;font-style:italic;letter-spacing:1px;color:#fff;line-height:1.1;flex-shrink:0}
+.logo .fit{color:var(--az)}
+.logo small{display:block;font-size:9px;font-style:normal;font-weight:500;color:rgba(255,255,255,.78);letter-spacing:3.5px;margin-top:1px}
+.nav-links{display:flex;gap:26px;font-size:14px;font-weight:500}
+.nav-links a{transition:color .2s}
+.nav-links a:hover,.nav-links a.active-link{color:#6699ff}
+.nav-cta{min-height:40px;padding:8px 20px;font-size:13px}
+.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:30px;height:21px;background:none;border:0;cursor:pointer;z-index:60;order:3;flex-shrink:0}
+.menu-toggle span{height:3px;background:#fff;border-radius:2px;transition:.3s}
+@media(max-width:899px){
+.menu-toggle{display:flex}
+.nav-cta{order:2;margin-left:auto;padding:8px 16px}
+.nav-links{position:fixed;top:0;right:0;width:78%;max-width:320px;height:100vh;height:100dvh;background:rgba(12,17,29,.97);border-left:1px solid rgba(255,255,255,.14);box-shadow:-10px 0 32px rgba(0,0,0,.55);flex-direction:column;padding:90px 30px 30px;gap:24px;font-size:17px;transform:translateX(105%);visibility:hidden;transition:transform .3s,visibility .3s;z-index:55;overflow-y:auto}
+.nav-links.active{transform:none;visibility:visible}
+.menu-toggle.active span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.menu-toggle.active span:nth-child(2){opacity:0}
+.menu-toggle.active span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+}
+
+/* HERO */
+.hero{position:relative;min-height:calc(100vh - 68px);min-height:calc(100svh - 68px);display:flex;align-items:center;padding:clamp(40px,8vw,90px) 0;
+background:radial-gradient(ellipse 70% 60% at 85% 20%,rgba(0,82,255,.30),transparent 70%),radial-gradient(ellipse 60% 50% at 10% 100%,rgba(0,82,255,.16),transparent 70%),linear-gradient(180deg,#07090f 0%,#050505 100%)}
+.hero .container{width:100%}
+.hero-content{max-width:640px}
+.hero .eyebrow{font-size:clamp(13px,1.5vw,15px);font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,6vw,64px);font-weight:900;color:#fff;line-height:1.05;letter-spacing:-.5px;text-transform:uppercase}
+.hero h1 .azul{display:block;font-style:italic;color:var(--az);margin-top:2px}
+.hero .lead{margin-top:20px;max-width:480px;font-size:clamp(15px,1.8vw,18px);color:#e2e6ef;line-height:1.55}
+.hero-ctas{margin-top:28px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.trust{margin-top:clamp(36px,6vw,56px);padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:18px 38px;flex-wrap:wrap;max-width:760px}
+.trust-item{display:flex;align-items:center;gap:12px}
+.trust-icon{width:38px;height:38px;display:flex;align-items:center;justify-content:center;color:var(--azt);flex-shrink:0;filter:drop-shadow(0 0 10px rgba(0,82,255,.45))}
+.trust-icon svg{width:28px;height:28px}
+.trust-text{font-size:13.5px;font-weight:600;line-height:1.3;color:#f0f4ff}
+.trust-text span{display:block;color:#c6d0e3;font-weight:500}
+@media(max-width:600px){
+body{padding-top:64px}
+.hero{min-height:auto}
+.hero-ctas .btn{width:100%}
+}
+
+/* TICKER */
+.ticker{background:var(--az);color:#fff;padding:12px 0;overflow:hidden;white-space:nowrap;font-weight:900;font-size:14px;letter-spacing:1px;font-style:italic;text-transform:uppercase}
+.ticker-track{display:inline-flex;gap:30px;animation:tk 28s linear infinite;will-change:transform}
+@keyframes tk{to{transform:translateX(-50%)}}
+
+/* DIFERENCIAIS */
+.grid2{display:grid;gap:16px}
+@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr;gap:20px}}
+.why-card{background:linear-gradient(160deg,#0f131d,#0a0a0a);border:1px solid var(--bd);border-radius:16px;padding:clamp(20px,3vw,30px)}
+.icon-svg{width:54px;height:54px;border-radius:50%;border:2px solid var(--az);padding:13px;margin-bottom:14px;color:var(--azt);box-shadow:0 0 10px rgba(0,82,255,.4);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.why-card h3{font-size:18px;color:#fff;margin-bottom:8px}
+.why-card p{font-size:14.5px;color:var(--cz)}
+
+/* PLANOS */
+.planos{display:grid;gap:22px;max-width:1000px;margin:0 auto;padding-top:14px}
+@media(min-width:760px){.planos{grid-template-columns:repeat(3,1fr);gap:16px;align-items:center}}
+@media(min-width:960px){.planos{gap:22px}}
+.plano{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:28px 20px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;position:relative}
+.plano.destaque{border:2px solid var(--az);background:linear-gradient(180deg,#031c54,#0d0d0d);box-shadow:0 8px 30px rgba(0,82,255,.35)}
+@media(min-width:960px){.plano.destaque{transform:scale(1.05);z-index:2}}
+@media(max-width:759px){.plano.destaque{order:-1}.plano{max-width:460px;width:100%;margin:0 auto}}
+.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:#fff;color:#000;font-size:10px;font-weight:900;padding:4px 12px;border-radius:20px;text-transform:uppercase;white-space:nowrap}
+.badge.ouro{background:var(--ouro)}
+.plano h3{color:#fff;font-size:18px}
+.preco{font-size:clamp(26px,3vw,30px);font-weight:900;color:var(--azt);margin:6px 0 12px}
+.preco span{font-size:12px;color:var(--cz);font-weight:400}
+.destaque .preco{color:#fff}
+.plano li{font-size:13.5px;margin-bottom:7px}
+.plano .btn{width:100%}
+.nota{max-width:960px;margin:24px auto 0;text-align:center;color:#8a8a8a;font-size:12.5px}
+
+/* VISITA */
+.visita{display:grid;gap:20px;max-width:960px;margin:0 auto}
+@media(min-width:800px){.visita{grid-template-columns:1fr 1fr}}
+.visita.solo{max-width:520px;grid-template-columns:1fr}
+.panel{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:clamp(20px,3vw,30px) clamp(18px,3vw,26px)}
+.panel h3{color:#fff;font-size:20px;margin-bottom:6px}
+.panel>p{color:var(--cz);font-size:14px;margin-bottom:16px}
+.aberto{display:inline-block;font-size:12px;font-weight:800;padding:4px 10px;border-radius:20px;margin-bottom:14px}
+.aberto.on{background:rgba(37,211,102,.15);color:#4ade80;border:1px solid rgba(37,211,102,.4)}
+.aberto.off{background:rgba(255,255,255,.06);color:#c6c6c6;border:1px solid #333}
+.horas li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.horas li:last-child{border-bottom:0}
+.horas li b{color:#fff;font-weight:600}
+.horas .hoje b,.horas .hoje span{color:var(--azt)}
+.field{display:grid;gap:6px;margin-bottom:14px}
+.field label{font-size:13px;font-weight:600;color:#d6dbe6}
+.field input,.field select{width:100%;min-height:48px;padding:10px 14px;background:#07090f;color:#fff;border:1px solid #2a3144;border-radius:10px;font:inherit;font-size:16px}
+.field input:focus,.field select:focus{border-color:var(--az);outline:0;box-shadow:0 0 0 3px rgba(0,82,255,.3)}
+.panel form .btn{width:100%}
+.priv{margin-top:12px;font-size:12px;color:#8a8a8a}
+
+/* FAQ */
+.faq{max-width:760px;margin:0 auto;display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:0 18px}
+summary{cursor:pointer;font-weight:700;color:#fff;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:var(--azt);font-size:22px;line-height:1}
+details[open] summary::after{content:'–'}
+details p{color:var(--cz);font-size:14.5px;padding-bottom:16px}
+
+/* LOCAL */
+.local{display:grid;gap:0;max-width:1000px;margin:0 auto;border:1px solid #1a2233;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#0c101b,#0a0c12);box-shadow:0 12px 34px rgba(0,82,255,.14),0 10px 28px rgba(0,0,0,.5)}
+@media(min-width:800px){.local{grid-template-columns:1.25fr 1fr}}
+.local-map{position:relative;min-height:280px;background:linear-gradient(135deg,#0b1a3d,#0d0d0d)}
+.local-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.8) contrast(.95)}
+.local-info{padding:clamp(24px,4vw,40px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.local-info .icon-svg{margin:0}
+.local-info h3{color:#fff;font-size:clamp(20px,2.4vw,24px)}
+.local-end{color:#d6dbe6;font-size:15px;line-height:1.5;font-style:normal;overflow-wrap:anywhere}
+.local-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.local-btns .btn{flex:1 1 170px}
+
+/* RODAPÉ */
+footer{padding:44px 0 24px;border-top:1px solid var(--bd);background:#030303}
+.f-grid{display:grid;gap:30px;margin-bottom:34px}
+@media(min-width:640px){.f-grid{grid-template-columns:1.3fr 1fr 1fr}}
+.f-grid h3{color:#fff;font-size:14px;margin-bottom:12px}
+.f-grid li{color:var(--cz);font-size:14px;margin-bottom:8px;overflow-wrap:anywhere}
+.f-grid a:hover{color:var(--azt)}
+.f-bottom{color:#8a8a8a;font-size:12px;text-align:center;border-top:1px solid var(--bd);padding-top:20px}
+
+/* WHATSAPP */
+.whatsapp-btn{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:58px;height:58px;background:var(--zap);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:9999;transform:translateZ(0);animation:pulse 2s infinite;transition:scale .3s}
+.whatsapp-btn:hover{scale:1.1}
+.whatsapp-btn svg{width:32px;height:32px;fill:currentColor}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.7)}70%{box-shadow:0 0 0 15px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* ANIMAÇÃO DE ENTRADA (só esconde se o JS estiver funcionando) */
+.js .reveal{opacity:0;translate:0 24px;transition:opacity .6s,translate .6s}
+.js .reveal.reveal-visible{opacity:1;translate:0 0}
+@media(max-width:380px){.hero h1{font-size:30px}.logo{font-size:20px}.nav-cta{padding:8px 12px}}
+@media(prefers-reduced-motion:reduce){
+.ticker-track,.whatsapp-btn{animation:none}
+.js .reveal{transition:none}
+html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header>
+  <div class="nav">
+    <a href="#topo" class="logo" aria-label="MOVE.FIT Academia, ir ao topo">MOVE.<span class="fit">FIT</span><small>ACADEMIA</small></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Principal">
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#planos">Planos</a>
+      <a href="#visita">Visita</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#localizacao" data-nav-local>Onde estamos</a>
+    </nav>
+    <a href="#planos" class="btn btn-grad nav-cta">Matricule-se</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="topo">
+  <div class="container">
+    <div class="hero-content">
+      <p class="eyebrow">Academia em Castanhal-PA</p>
+      <h1>Sua evolução começa na<br><span class="azul">MOVE.FIT</span></h1>
+      <p class="lead">Ambiente climatizado, professores qualificados e planos que cabem no seu bolso. Venha conhecer.</p>
+      <div class="hero-ctas">
+        <a href="#planos" class="btn btn-grad btn-lg">Ver planos e matricular</a>
+        <a href="#visita" class="btn btn-outline btn-lg">Agendar visita</a>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/><line x1="19.07" y1="4.93" x2="4.93" y2="19.07"/><polyline points="9 5 12 8 15 5"/><polyline points="15 19 12 16 9 19"/><polyline points="5 9 8 12 5 15"/><polyline points="19 15 16 12 19 9"/></svg></div>
+        <div class="trust-text">Ambiente<span>100% climatizado</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <div class="trust-text">Professores<span>qualificados</span></div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <div class="trust-text">Matrícula<span>pelo WhatsApp</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="tk"><span>ACADEMIA EM CASTANHAL • AMBIENTE CLIMATIZADO • PROFESSORES QUALIFICADOS • EQUIPAMENTOS MODERNOS • PLANOS A PARTIR DE R$ 70/MÊS •</span></div></div>
+
+<section id="diferenciais">
+  <div class="container">
+    <div class="sec-head"><h2>Por que a <span class="azul">MOVE.FIT</span>?</h2><p>Mais do que uma sala de musculação: um lugar para cuidar do corpo e da rotina.</p></div>
+    <div class="grid2">
+      <div class="why-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <h3>Professores qualificados</h3><p>Equipe que orienta sua execução, corrige a postura e acompanha sua evolução.</p></div>
+      <div class="why-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c2 .7 3.5 2.6 3.5 5.6"/></svg>
+        <h3>Comunidade ativa</h3><p>Ambiente acolhedor para todas as idades. Motivação e amizade em cada treino.</p></div>
+      <div class="why-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.76V3.5a2 2 0 0 0-4 0v11.26a4 4 0 1 0 4 0z"/></svg>
+        <h3>Ambiente agradável</h3><p>Estrutura climatizada, equipamentos modernos e o conforto que você merece.</p></div>
+      <div class="why-card">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <h3>Atendimento direto</h3><p>Tire dúvidas, agende sua visita e faça sua matrícula pelo WhatsApp, sem burocracia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="planos">
+  <div class="container">
+    <div class="sec-head"><h2>Escolha seu <span class="azul">plano</span></h2><p>Comece hoje e evolua no seu ritmo.</p></div>
+    <div class="planos">
+      <div class="plano"><div><h3>Mensal</h3><div class="preco">R$ 80,00 <span>/mês</span></div>
+        <ul><li>✔ Sem fidelidade</li><li>✔ Acesso total à musculação</li></ul></div>
+        <a href="#" data-plano="Mensal" class="btn btn-grad">Matricular agora</a></div>
+      <div class="plano destaque"><div class="badge ouro">🔥 Mais recomendado</div><div><h3>Trimestral</h3><div class="preco">R$ 75,00 <span>/mês</span></div>
+        <ul><li>✔ Economia de R$ 15 no trimestre</li><li>✔ Acesso total à musculação</li><li>✔ Melhor custo-benefício</li></ul></div>
+        <a href="#" data-plano="Trimestral" class="btn btn-grad">Matricular agora</a></div>
+      <div class="plano"><div class="badge">Melhor valor</div><div><h3>Semestral</h3><div class="preco">R$ 70,00 <span>/mês</span></div>
+        <ul><li>✔ Menor mensalidade</li><li>✔ Economia de R$ 60 no semestre</li><li>✔ Acesso total à musculação</li></ul></div>
+        <a href="#" data-plano="Semestral" class="btn btn-grad">Matricular agora</a></div>
+    </div>
+    <p class="nota">Economia calculada em relação a pagar o plano Mensal pelo mesmo período. A matrícula é finalizada pelo WhatsApp.</p>
+  </div>
+</section>
+
+<section id="visita">
+  <div class="container">
+    <div class="sec-head"><h2>Agende sua <span class="azul">visita</span></h2><p>Conheça a academia antes de decidir. Conte um pouco sobre você e fale direto com a gente.</p></div>
+    <div class="visita" id="visitaGrid">
+      <div class="panel" id="painelHoras">
+        <h3>Horário de funcionamento</h3>
+        <div id="aberto" class="aberto" hidden></div>
+        <ul class="horas" id="horas"></ul>
+      </div>
+      <div class="panel">
+        <h3>Fale com a gente</h3>
+        <p>Preencha e continue pelo WhatsApp com a mensagem pronta.</p>
+        <form id="visitaForm" novalidate>
+          <div class="field"><label for="fNome">Seu nome</label><input id="fNome" name="nome" type="text" autocomplete="given-name" maxlength="60" required></div>
+          <div class="field"><label for="fObj">Seu objetivo</label>
+            <select id="fObj" name="objetivo"><option>Saúde e bem-estar</option><option>Emagrecer</option><option>Ganhar massa muscular</option><option>Conhecer a academia</option></select></div>
+          <div class="field"><label for="fPlano">Plano de interesse</label>
+            <select id="fPlano" name="plano"><option>Ainda não sei</option><option>Mensal</option><option>Trimestral</option><option>Semestral</option></select></div>
+          <button type="submit" class="btn btn-grad btn-lg">Continuar no WhatsApp</button>
+          <p class="priv" id="formMsg" role="status"></p>
+          <p class="priv">O que você digita aqui só serve para montar a mensagem. Nada é guardado neste site.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="duvidas">
+  <div class="container">
+    <div class="sec-head"><h2>Dúvidas <span class="azul">frequentes</span></h2></div>
+    <div class="faq">
+      <details><summary>Existe fidelidade?</summary><p>O plano Mensal não tem fidelidade. Os planos Trimestral e Semestral oferecem mensalidades menores.</p></details>
+      <details><summary>Quais são os horários?</summary><p>Chame no WhatsApp para confirmar os horários de funcionamento.</p></details>
+      <details><summary>Como faço minha matrícula?</summary><p>Escolha o plano e clique em "Matricular agora". Você será direcionado ao WhatsApp para finalizar com a nossa equipe.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="localizacao" hidden>
+  <div class="container">
+    <div class="sec-head"><h2>Onde <span class="azul">estamos</span></h2><p>Venha treinar pertinho de você, em Castanhal.</p></div>
+    <div class="local">
+      <div class="local-map"><iframe id="mapaFrame" title="Mapa com a localização da MOVE.FIT" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <div class="local-info">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3>MOVE.FIT Castanhal</h3>
+        <address class="local-end" data-endereco></address>
+        <div class="local-btns">
+          <a href="#" data-rota target="_blank" rel="noopener" class="btn btn-grad">Como chegar</a>
+          <a href="#" data-maps target="_blank" rel="noopener" class="btn btn-outline">Abrir no Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <div class="logo">MOVE.<span class="fit">FIT</span><small>ACADEMIA</small></div>
+        <p style="color:var(--cz);font-size:13.5px;margin-top:14px;max-width:300px">Sua saúde e performance em primeiro lugar. Venha fazer parte do nosso time.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li id="fCid">Castanhal - PA</li>
+          <li id="fEnd" hidden data-endereco></li>
+          <li><a href="#" data-whats id="fZap" target="_blank" rel="noopener"></a></li>
+          <li id="fMail" hidden><a href="#" data-email></a></li>
+          <li id="fInsta" hidden><a href="#" data-insta target="_blank" rel="noopener"></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#planos">Planos</a></li>
+          <li><a href="#visita">Agendar visita</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#" data-trabalhe target="_blank" rel="noopener">Trabalhe conosco</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">© <span id="yr">2026</span> MOVE.FIT. Todos os direitos reservados.<span id="cnpj"></span></div>
+  </div>
+</footer>
+
+<a href="#" data-whats class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2a13.98 13.98 0 0 0-12 21.13L2 30l7.1-1.85A13.98 13.98 0 1 0 16 2zm0 25.5a11.45 11.45 0 0 1-5.85-1.6l-.42-.25-4.35 1.14 1.16-4.24-.28-.44A11.48 11.48 0 1 1 16 27.5zm6.28-8.56c-.34-.17-2.03-1-2.35-1.11-.31-.12-.54-.17-.77.17-.23.34-.89 1.11-1.09 1.34-.2.23-.4.26-.74.09a9.33 9.33 0 0 1-2.75-1.7 10.28 10.28 0 0 1-1.9-2.36c-.2-.34-.02-.52.15-.69.15-.15.34-.4.51-.6.17-.2.23-.34.34-.57.11-.23.06-.43-.03-.6-.09-.17-.77-1.86-1.06-2.54-.28-.67-.56-.58-.77-.59-.2 0-.43-.01-.66-.01-.23 0-.6.09-.91.43-.31.34-1.2 1.17-1.2 2.85s1.23 3.31 1.4 3.54c.17.23 2.42 3.7 5.87 5.18.82.35 1.46.56 1.96.72.82.26 1.57.22 2.16.14.66-.1 2.03-.83 2.31-1.63.28-.8.28-1.48.2-1.63-.08-.14-.31-.23-.65-.4z"/></svg>
+</a>
+
+<script>
+(function(){
+  /* ============ DADOS DA ACADEMIA: edite só aqui ============ */
+  var CONFIG={
+    nome:'MOVE.FIT',
+    whats:'5591992035374',            // DDI + DDD + número, só dígitos
+    whatsMsg:'Olá! Gostaria de saber mais sobre a MOVE.FIT',
+    trabalheMsg:'Olá! Tenho interesse em trabalhar na MOVE.FIT. Posso enviar meu currículo?',
+    email:'',                         // opcional: aparece no rodapé quando preenchido
+    instagram:'',                     // opcional: só o usuário, ex.: 'move.fit.academia'
+    endereco:'Dr. Laureno Francisco Alves de Melo, 474 - Jaderlândia, Castanhal - PA',   // a seção "Onde estamos" só aparece com endereço
+    maps:'',                          // opcional: link do Google Maps; vazio = busca pelo endereço
+    cnpj:'',                          // ex.: '00.000.000/0001-00'
+    /* Horários (opcional): dias 0=dom ... 6=sáb. Exemplo:
+       {rotulo:'Segunda a sexta',dias:[1,2,3,4,5],abre:'05:30',fecha:'22:00'},
+       {rotulo:'Sábado',dias:[6],abre:'08:00',fecha:'12:00'},
+       {rotulo:'Domingo',dias:[0],abre:'',fecha:''}   // vazio = fechado */
+    horarios:[]
+  };
+  var $=function(i){return document.getElementById(i)};
+  var $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var zap=function(msg){return 'https://wa.me/'+CONFIG.whats+'?text='+encodeURIComponent(msg)};
+
+  /* ---------- links e textos ---------- */
+  $$('[data-whats]').forEach(function(a){a.href=zap(CONFIG.whatsMsg)});
+  $$('[data-trabalhe]').forEach(function(a){a.href=zap(CONFIG.trabalheMsg)});
+  var n=CONFIG.whats;
+  $('fZap').textContent='+'+n.slice(0,2)+' ('+n.slice(2,4)+') '+n.slice(4,-4)+'-'+n.slice(-4);
+  if(CONFIG.email){var m=document.querySelector('[data-email]');m.href='mailto:'+CONFIG.email;m.textContent=CONFIG.email;$('fMail').hidden=false}
+  if(CONFIG.instagram){var ig=document.querySelector('[data-insta]');ig.href='https://instagram.com/'+CONFIG.instagram;ig.textContent='@'+CONFIG.instagram;$('fInsta').hidden=false}
+  if(CONFIG.endereco){
+    $$('[data-endereco]').forEach(function(el){el.textContent=CONFIG.endereco});
+    $('fEnd').hidden=false;$('fCid').hidden=true;$('localizacao').hidden=false;
+    var q=encodeURIComponent(CONFIG.endereco);
+    $$('[data-maps]').forEach(function(a){a.href=CONFIG.maps||'https://www.google.com/maps/search/?api=1&query='+q});
+    $$('[data-rota]').forEach(function(a){a.href='https://www.google.com/maps/dir/?api=1&destination='+q});
+    $('mapaFrame').src='https://www.google.com/maps?q='+q+'&output=embed';
+  }else{var nl=document.querySelector('[data-nav-local]');if(nl)nl.remove()}
+  if(CONFIG.cnpj)$('cnpj').textContent=' CNPJ '+CONFIG.cnpj+'.';
+  $('yr').textContent=new Date().getFullYear();
+
+  /* planos: sempre abrem o WhatsApp com o plano escolhido */
+  $$('[data-plano]').forEach(function(a){
+    a.href=zap('Olá! Quero me matricular na MOVE.FIT no plano '+a.getAttribute('data-plano')+'.');
+    a.target='_blank';a.rel='noopener';
+  });
+
+  /* ---------- horários + "aberto agora" (só se houver horários) ---------- */
+  function agora(){
+    var o={};
+    new Intl.DateTimeFormat('en-US',{timeZone:'America/Belem',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});
+    return {dow:{Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday],min:(+o.hour%24)*60+ +o.minute};
+  }
+  function mins(h){var p=h.split(':');return +p[0]*60+ +p[1]}
+  function fmt(h){return h.replace(':','h').replace(/h00$/,'h')}
+  if(!CONFIG.horarios.length){
+    $('painelHoras').remove();$('visitaGrid').classList.add('solo');
+  }else{
+    var ul=$('horas'),box=$('aberto'),t=agora(),aberto=false;
+    CONFIG.horarios.forEach(function(h){
+      var li=document.createElement('li'),b=document.createElement('b'),s=document.createElement('span');
+      b.textContent=h.rotulo;
+      s.textContent=h.abre&&h.fecha?fmt(h.abre)+' às '+fmt(h.fecha):'Fechado';
+      if(h.dias.indexOf(t.dow)>-1){li.className='hoje';if(h.abre&&h.fecha&&t.min>=mins(h.abre)&&t.min<mins(h.fecha))aberto=true}
+      li.appendChild(b);li.appendChild(s);ul.appendChild(li);
+    });
+    box.hidden=false;box.className='aberto '+(aberto?'on':'off');
+    box.textContent=aberto?'Aberto agora':'Fechado agora';
+  }
+
+  /* ---------- formulário -> WhatsApp ---------- */
+  $('visitaForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var f=e.target,nome=f.nome.value.trim().replace(/\s+/g,' '),msg=$('formMsg');
+    if(!nome){msg.textContent='Digite seu nome para continuar.';f.nome.focus();return}
+    msg.textContent='';
+    var url=zap('Olá! Meu nome é '+nome+'. Quero agendar uma visita na '+CONFIG.nome+'. Meu objetivo: '+f.objetivo.value+'. Plano de interesse: '+f.plano.value+'.');
+    var w=window.open(url,'_blank');
+    if(w){w.opener=null}else{location.href=url}
+  });
+
+  /* ---------- menu mobile ---------- */
+  var tg=$('menuToggle'),nv=$('navLinks'),hd=document.querySelector('header');
+  function set(o){tg.classList.toggle('active',o);nv.classList.toggle('active',o);tg.setAttribute('aria-expanded',o);tg.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');document.body.classList.toggle('no-scroll',o)}
+  tg.onclick=function(){set(!nv.classList.contains('active'))};
+  nv.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
+  document.addEventListener('click',function(e){if(!nv.contains(e.target)&&!tg.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nv.classList.contains('active')){set(false);tg.focus()}});
+  addEventListener('resize',function(){if(innerWidth>899)set(false)});
+  function sc(){hd.classList.toggle('scrolled',scrollY>10)}
+  addEventListener('scroll',sc,{passive:true});sc();
+
+  /* ---------- ticker (duplica o texto para o loop ficar contínuo) ---------- */
+  var tk=$('tk');tk.innerHTML+=tk.innerHTML;tk.innerHTML+=tk.innerHTML;
+
+  /* ---------- link ativo no menu + animação de entrada ---------- */
+  var links=[].slice.call(nv.querySelectorAll('a')),
+      rm=matchMedia('(prefers-reduced-motion:reduce)').matches,io='IntersectionObserver' in window;
+  if(io){
+    var no=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('active-link',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-40% 0px -50% 0px'});
+    links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)no.observe(s)});
+  }
+  var rv=$$('.why-card,.plano,.panel,.local');
+  if(rm||!io){rv.forEach(function(el){el.classList.add('reveal-visible')})}
+  else{
+    rv.forEach(function(el){el.classList.add('reveal')});
+    var ro=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('reveal-visible');o.unobserve(e.target)}})},{threshold:.1});
+    rv.forEach(function(el){ro.observe(el)});
+  }
+})();
+</script>
+</body>
+</html>
